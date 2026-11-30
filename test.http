@@ -1,0 +1,12 @@
+POST http://localhost:5000/api/leads
+Content-Type: application/json
+
+{
+  "organizationId": "6afdb91fefdb78c29935dab9",
+  "leadCode": "LEAD-0002",
+  "firstName": "Zain",
+  "lastName": "Khan",
+  "email": "zain@example.com",
+  "status": "new",
+  "assignedTo": "6afdbb0befdb78c29935dac9"
+}
